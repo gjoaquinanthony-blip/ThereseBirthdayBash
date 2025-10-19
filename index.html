@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Therese Clementine's 1st Birthday Attendance</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎀 Therese Clementine A. Gonzales' 1st Birthday 🎀</h1>
+    <p><strong>Date:</strong> November 8, 2025 | <strong>Time:</strong> 1:00 - 3:00 PM</p>
+    <p><strong>Venue:</strong> M. Concepcion Avenue, corner R. Jabson Street, Pasig</p>
+
+    <form id="attendance-form">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="number" id="guests" placeholder="Number of Guests" min="1" required />
+      <input type="text" id="message" placeholder="Message or Greeting (optional)" />
+      <button type="submit" class="submit-btn">🎉 Submit Attendance</button>
+    </form>
+
+    <h2>🎈 Confirmed Guests 🎈</h2>
+    <ul id="attendance-list"></ul>
+
+    <button id="download-btn" class="download-btn">📥 Download Attendance List (CSV)</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
